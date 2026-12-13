@@ -423,6 +423,19 @@ button.app-link {
   line-height: 1.05;
 }
 
+.dialog-version {
+  display: inline-block;
+  margin: 10px 0 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 209, 178, 0.35);
+  background: rgba(0, 209, 178, 0.1);
+  color: var(--teal);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
 .dialog-close {
   display: grid;
   width: 34px;

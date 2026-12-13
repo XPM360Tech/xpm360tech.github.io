@@ -191,3 +191,22 @@ document.addEventListener("click", (e) => {
   }
 });
 
+// Auto-sync version badges inside "More info" dialogs from Apps/versions.json
+(function syncAppVersionBadges() {
+  const badges = document.querySelectorAll("[data-version-app]");
+  if (!badges.length) return;
+  fetch("Apps/versions.json", { cache: "no-store" })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data) => {
+      if (!data) return;
+      badges.forEach((el) => {
+        const key = el.getAttribute("data-version-app");
+        const entry = key && data[key];
+        if (entry && entry.latest_version) {
+          el.textContent = `Version ${entry.latest_version}`;
+        }
+      });
+    })
+    .catch(() => {});
+})();
+
