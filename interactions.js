@@ -166,7 +166,20 @@ document.addEventListener("click", (e) => {
       0xFF6B00 // Papaya Orange
     );
   }
-  // 2. Android APK Download (.apk)
+  // 2. Google Play Store click
+  else if (action === "play_store" || href.includes("play.google.com")) {
+    trackEvent(
+      "rolling_drum_downloads",
+      "▶️ Google Play Store Opened",
+      "A visitor clicked **GOOGLE PLAY** for **Rolling Drum: Spin The Wheel**!",
+      [
+        { name: "Store", value: "Google Play Store", inline: true },
+        { name: "Platform", value: "Android", inline: true },
+      ],
+      0x00E5C0 // Teal
+    );
+  }
+  // 3. Android APK Download (.apk)
   else if (href.includes(".apk") || (app.includes("drum") && action === "download")) {
     trackEvent(
       "rolling_drum_downloads",

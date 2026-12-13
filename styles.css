@@ -473,6 +473,24 @@ button.app-link {
   display: inline-flex;
 }
 
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.app-play-btn {
+  border-color: var(--teal);
+  background: rgba(0, 209, 178, 0.14);
+  color: var(--teal);
+}
+
+.app-play-btn:hover {
+  background: var(--teal);
+  color: var(--black);
+}
+
 .dialog-figure {
   margin: 0 0 20px;
   display: flex;
