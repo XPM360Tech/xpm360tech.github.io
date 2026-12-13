@@ -1,10 +1,10 @@
 {
   "za.co.norvil.roller": {
     "name": "Rolling Drum: Spin The Wheel",
-    "latest_version": "1.1.0",
-    "version_code": 8,
+    "latest_version": "1.1.1",
+    "version_code": 9,
     "download_url": "https://norvil.co.za/Apps/RollingDrum.apk",
-    "release_notes": "Integrated real Google AdMob Rewarded Video Ads and Google Play Billing v7 for Lifetime VIP Pass."
+    "release_notes": "Upgraded Google Play Billing Library to v8.0.0 alongside real Google AdMob Rewarded Video Ads."
   },
   "norvil_pmo": {
     "name": "NorVil Tech - Personal Music Organizer",
