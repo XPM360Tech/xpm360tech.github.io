@@ -1,10 +1,10 @@
 {
   "za.co.norvil.roller": {
     "name": "Rolling Drum: Spin The Wheel",
-    "latest_version": "1.0.4",
-    "version_code": 5,
+    "latest_version": "1.0.5",
+    "version_code": 6,
     "download_url": "https://norvil.co.za/Apps/RollingDrum.apk",
-    "release_notes": "Android back button navigation, 30s partner ads, and sleek new NorVil app icon."
+    "release_notes": "Status bar safe-area polish, Support & Privacy Policy links in Options, and live install telemetry."
   },
   "norvil_pmo": {
     "name": "NorVil Tech - Personal Music Organizer",
