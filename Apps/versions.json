@@ -1,10 +1,10 @@
 {
   "za.co.norvil.roller": {
     "name": "Rolling Drum: Spin The Wheel",
-    "latest_version": "1.1.1",
-    "version_code": 9,
+    "latest_version": "1.1.2",
+    "version_code": 10,
     "download_url": "https://play.google.com/store/apps/details?id=za.co.norvil.roller",
-    "release_notes": "Upgraded Google Play Billing Library to v8.0.0 alongside real Google AdMob Rewarded Video Ads."
+    "release_notes": "Fixed intermittent white-screen flashing on Android after watching rewarded video ads."
   },
   "norvil_pmo": {
     "name": "NorVil Tech - Personal Music Organizer",
