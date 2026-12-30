@@ -20,6 +20,9 @@ document.querySelectorAll("[data-paddle-price]").forEach((btn) => {
   btn.addEventListener("click", (e) => {
     e.preventDefault();
     const priceId = btn.dataset.paddlePrice;
+    const dialog = btn.closest(".app-info-dialog");
+    if (dialog?.open) dialog.close();
+
     if (typeof Paddle !== "undefined" && PADDLE_CLIENT_TOKEN) {
       Paddle.Checkout.open({
         items: [{ priceId: priceId, quantity: 1 }],
