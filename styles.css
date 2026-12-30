@@ -546,33 +546,6 @@ button.app-link {
   letter-spacing: 0.04em;
 }
 
-.sr-feature-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 0 0 11px;
-}
-
-.sr-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 3px 9px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: #12151c;
-  color: #d7dddb;
-  font-size: 10.5px;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-.sr-pill-highlight {
-  border-color: rgba(0, 209, 178, 0.45);
-  background: rgba(0, 209, 178, 0.12);
-  color: var(--teal);
-  font-weight: 700;
-}
-
 .sr-showcase-gallery {
   display: grid;
   gap: 14px;
@@ -1107,6 +1080,7 @@ button.app-link {
   .app-icon {
     width: 112px;
     max-height: 80px;
+    align-self: start;
   }
 
   .app-details h3 {
