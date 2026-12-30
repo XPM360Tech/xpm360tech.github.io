@@ -17,5 +17,11 @@
     "latest_version": "1.0.0",
     "download_url": "https://norvil.co.za/Apps/RaceTelemetry_Setup.exe",
     "release_notes": "Initial release."
+  },
+  "norvil_screen_recorder": {
+    "name": "NorVil Tech - Screen Recorder",
+    "latest_version": "1.0.0",
+    "download_url": "https://norvil.co.za/Apps/NorVilScreenRecorder_Setup_v1.0.0.exe",
+    "release_notes": "100% Free Windows screen & audio recorder — Native/4K 60 FPS capture, panoramic multi-screen & TV recording, cross-display area drag, cursor halo & click ripples, crash-safe MP4 saving, and NORVIL TECH Authenticode signing."
   }
 }

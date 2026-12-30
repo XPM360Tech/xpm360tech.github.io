@@ -153,8 +153,21 @@ document.addEventListener("click", (e) => {
   const action = target.getAttribute("data-analytics-action") || "";
   const href = (target.getAttribute("href") || "").toLowerCase();
 
-  // 1. Windows PC Software (.exe)
-  if (href.includes(".exe") || (app.includes("music") && action === "download")) {
+  // 1a. Windows PC Software — NorVil Screen Recorder (.exe)
+  if (app === "screen_recorder" || href.includes("norvilscreenrecorder")) {
+    trackEvent(
+      "screen_recorder_downloads",
+      "🎥 New Software Download (NorVil Screen Recorder)",
+      "A visitor clicked to download **NorVil Tech - Screen Recorder** (100% Free Edition) for Windows PC!",
+      [
+        { name: "File", value: "NorVilScreenRecorder_Setup_v1.0.0.exe", inline: true },
+        { name: "Platform", value: "Windows PC (64-bit)", inline: true },
+      ],
+      0x00E5C0 // NorVil Teal
+    );
+  }
+  // 1b. Windows PC Software — Personal Music Organizer (.exe)
+  else if (href.includes(".exe") || (app.includes("music") && action === "download")) {
     trackEvent(
       "pmo_downloads",
       "💻 New Software Download (Windows EXE)",

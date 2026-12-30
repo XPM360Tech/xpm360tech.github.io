@@ -520,6 +520,123 @@ button.app-link {
   line-height: 1.4;
 }
 
+/* NorVil Screen Recorder Free Showcase & 2-Image Gallery */
+.app-info-dialog-wide {
+  width: min(600px, calc(100vw - 32px));
+}
+
+.sr-meta {
+  margin: -8px 0 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.free-forever-badge {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+  padding: 7px 10px;
+  border: 1px solid rgba(0, 209, 178, 0.45);
+  background: rgba(0, 209, 178, 0.1);
+  color: var(--teal);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.sr-feature-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 11px;
+}
+
+.sr-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #12151c;
+  color: #d7dddb;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.sr-pill-highlight {
+  border-color: rgba(0, 209, 178, 0.45);
+  background: rgba(0, 209, 178, 0.12);
+  color: var(--teal);
+  font-weight: 700;
+}
+
+.sr-showcase-gallery {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 20px;
+}
+
+.sr-showcase-card {
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #12151c;
+}
+
+.sr-showcase-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.sr-showcase-card figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.sr-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 22px;
+}
+
+.sr-highlight-item {
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #12151c;
+}
+
+.sr-highlight-title {
+  margin: 0 0 4px;
+  color: var(--teal);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.sr-highlight-desc {
+  margin: 0;
+  color: #cfd5d3;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+@media (max-width: 560px) {
+  .sr-highlights-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .support-launcher {
   position: fixed;
   z-index: 20;
